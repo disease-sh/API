@@ -83,3 +83,8 @@
     height: 150px;
   }
 }
+
+.no-inline {
+  display: block;
+}
+
